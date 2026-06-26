@@ -1,0 +1,66 @@
+@model ClinicAppointmentBookingWebsite.Models.DoctorAvailability
+
+@{
+    ViewData["Title"] = "Delete Doctor Availability";
+}
+
+<h1>Delete Doctor Availability</h1>
+
+<hr />
+
+<div class="card">
+    <div class="card-body">
+
+        <h5 class="text-danger mb-3">
+            Are you sure you want to delete this availability?
+        </h5>
+
+        <dl class="row">
+
+            <dt class="col-sm-3">
+                Doctor
+            </dt>
+            <dd class="col-sm-9">
+                @Model.Doctor?.FullName
+            </dd>
+
+            <dt class="col-sm-3">
+                Day
+            </dt>
+            <dd class="col-sm-9">
+                @Model.DayOfWeek
+            </dd>
+
+            <dt class="col-sm-3">
+                Start Time
+            </dt>
+            <dd class="col-sm-9">
+                @Model.StartTime
+            </dd>
+
+            <dt class="col-sm-3">
+                End Time
+            </dt>
+            <dd class="col-sm-9">
+                @Model.EndTime
+            </dd>
+
+        </dl>
+
+        <form asp-action="Delete">
+
+            <input type="hidden" asp-for="Id" />
+
+            <input type="submit"
+                   value="Delete"
+                   class="btn btn-danger" />
+
+            <a asp-action="Index"
+               class="btn btn-secondary">
+                Back
+            </a>
+
+        </form>
+
+    </div>
+</div>

@@ -1,0 +1,71 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="text-center mb-5">
+    <h1 class="display-4">Clinic Appointment Booking System</h1>
+    <p class="lead">Welcome to our clinic management system.</p>
+
+    <a asp-controller="Appointments"
+       asp-action="Create"
+       class="btn btn-primary btn-lg">
+        Book Appointment
+    </a>
+</div>
+
+<div class="row text-center mb-5">
+
+    <div class="col-md-3">
+        <div class="card bg-primary text-white p-3">
+            <h5>Doctors</h5>
+            <h2>@ViewBag.Doctors</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card bg-success text-white p-3">
+            <h5>Specialties</h5>
+            <h2>@ViewBag.Specialties</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card bg-warning text-dark p-3">
+            <h5>Appointments</h5>
+            <h2>@ViewBag.Appointments</h2>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card bg-info text-white p-3">
+            <h5>Confirmed</h5>
+            <h2>@ViewBag.Confirmed</h2>
+        </div>
+    </div>
+
+</div>
+
+<div class="row">
+
+    <div class="col-md-4">
+        <div class="card p-4">
+            <h3>Qualified Doctors</h3>
+            <p>Choose the best doctor according to the specialty.</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-4">
+            <h3>Easy Booking</h3>
+            <p>Book your appointment online quickly and easily.</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-4">
+            <h3>Secure System</h3>
+            <p>Your data is protected using ASP.NET Core Identity.</p>
+        </div>
+    </div>
+
+</div>

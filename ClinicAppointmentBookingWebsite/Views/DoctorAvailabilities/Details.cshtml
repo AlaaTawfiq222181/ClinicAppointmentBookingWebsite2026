@@ -1,0 +1,57 @@
+@model ClinicAppointmentBookingWebsite.Models.DoctorAvailability
+
+@{
+    ViewData["Title"] = "Doctor Availability Details";
+}
+
+<h1>Doctor Availability Details</h1>
+
+<hr />
+
+<div class="card shadow">
+
+    <div class="card-header bg-dark text-white">
+        Doctor Availability Information
+    </div>
+
+    <div class="card-body">
+
+        <dl class="row">
+
+            <dt class="col-sm-3">
+                Doctor
+            </dt>
+
+            <dd class="col-sm-9">
+                @Model.Doctor?.FullName
+            </dd>
+
+            <dt class="col-sm-3">
+                Day
+            </dt>
+
+            <dd class="col-sm-9">
+                @Model.DayOfWeek
+            </dd>
+
+            <dt class="col-sm-3">
+                Start Time
+            </dt>
+
+            <dd class="col-sm-9">
+                @Model.StartTime
+            </dd>
+
+            <dt class="col-sm-3">
+                End Time
+            </dt>
+
+            <dd class="col-sm-9">
+                @Model.EndTime
+            </dd>
+
+        </dl>
+
+    </div>
+
+</div>

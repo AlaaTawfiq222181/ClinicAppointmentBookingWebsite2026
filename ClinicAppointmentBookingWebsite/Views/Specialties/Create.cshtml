@@ -1,0 +1,44 @@
+@model ClinicAppointmentBookingWebsite.Models.Specialty
+
+@{
+    ViewData["Title"] = "Create Specialty";
+}
+
+<h1>Create Specialty</h1>
+
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+
+        <form asp-action="Create">
+
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Name" class="control-label">Specialty Name</label>
+                <input asp-for="Name" class="form-control" />
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+
+            <!-- ÇÓã ÇáØÈíÈ ááÚÑÖ ÝÞØ -->
+            <div class="form-group mb-3">
+                <label class="control-label">Doctor Name</label>
+                <input class="form-control" placeholder="ÓíÊã ÇÎÊíÇÑ ÇáØÈíÈ ãä ÕÝÍÉ Doctors" readonly />
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+                <a asp-action="Index" class="btn btn-secondary">Back</a>
+            </div>
+
+        </form>
+
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
